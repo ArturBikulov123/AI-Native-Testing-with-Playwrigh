@@ -48,12 +48,15 @@
     },
     "dependencies": {
         "dotenv": "^17.4.2",
-        "zod": "^4.4.3"
+        "zod": "^4.6.6"
     },
     "lint-staged": {
         "*.{ts,tsx,js,jsx}": [
             "npx eslint --fix",
             "npx prettier --write"
         ]
+    },
+    "overrides": {
+        "minimatch@10": "^11.0.8"
     }
 }
